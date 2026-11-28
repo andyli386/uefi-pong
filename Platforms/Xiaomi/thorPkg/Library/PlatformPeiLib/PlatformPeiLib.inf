@@ -1,0 +1,20 @@
+[Defines]
+  INF_VERSION = 0x00010006
+  BASE_NAME = ThorPlatformPeiLib
+  FILE_GUID = A51B0D62-C9C7-4B0F-8E4C-9E2F3C1B0A01
+  MODULE_TYPE = PEIM
+  VERSION_STRING = 1.0
+  LIBRARY_CLASS = PlatformPeiLib
+
+[Sources]
+  PlatformPei.c
+
+[Packages]
+  SiliciumPkg/SiliciumPkg.dec
+  MdePkg/MdePkg.dec
+  ArmPkg/ArmPkg.dec
+
+[LibraryClasses]
+  PcdLib
+  HobLib
+  CacheMaintenanceLib

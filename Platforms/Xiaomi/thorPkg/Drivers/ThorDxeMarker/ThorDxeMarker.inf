@@ -1,0 +1,19 @@
+[Defines]
+  INF_VERSION = 0x00010006
+  BASE_NAME = ThorDxeMarker
+  FILE_GUID = 5B3C1E8A-9D4F-4A6B-8E2C-1F5A7B9D3E01
+  MODULE_TYPE = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT = ThorDxeMarkerEntry
+
+[Sources]
+  ThorDxeMarker.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+  ArmPkg/ArmPkg.dec
+
+[LibraryClasses]
+  UefiBootServicesTableLib
+  CacheMaintenanceLib
+  DebugLib
